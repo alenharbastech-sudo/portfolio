@@ -57,7 +57,7 @@ export default async function Home() {
             </div>
           </div>
           <figure className="hero-visual">
-            <Image src="/ah-logo.webp" alt="AH Embedded Solutions Portfolio — Hardware and Software" width={1728} height={576} sizes="(max-width: 800px) calc(100vw - 40px), (max-width: 1264px) calc(100vw - 64px), 1200px" priority />
+            <Image src="/ah-logo5.webp" alt="AH Embedded Solutions" width={1344} height={756} sizes="(max-width: 800px) calc(100vw - 40px), (max-width: 1264px) calc(100vw - 64px), 1200px" priority />
           </figure>
         </section>
 

@@ -46,7 +46,7 @@ a:focus-visible { outline: 3px solid #6c93ed; outline-offset: 4px; }
 .button-secondary { border-color: #cfd5dc; }
 .button-secondary:hover { border-color: var(--blue); color: var(--blue); }
 .hero-visual { overflow: hidden; margin: 48px 0 0; border: 1px solid #dbe2ea; border-radius: 14px; background: var(--surface); }
-.hero-visual img { display: block; width: 100%; height: auto; }
+.hero-visual img { display: block; width: 75%; height: auto; margin-inline: auto; aspect-ratio: 4 / 1; object-fit: cover; }
 
 .project-count { color: #7a8693; font-family: var(--font-geist-mono), monospace; font-size: 10px; letter-spacing: .07em; }
 .work { padding-block: 48px 128px; }

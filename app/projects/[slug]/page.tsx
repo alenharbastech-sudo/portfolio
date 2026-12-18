@@ -6,6 +6,8 @@ import { sanityFetch } from "@/sanity/lib/live";
 import { urlFor } from "@/sanity/lib/image";
 import { projectImageUrl, projectQuery, type Project } from "@/sanity/lib/projects";
 
+export const dynamic = "force-dynamic";
+
 const localDriveVideos: Record<string, string> = {
   "1Qdlw_OXiI_xoFYF2_p75PJfWvDV9AGZy": "/videos/eosys-ecu-vid-20220529-141452.mp4",
   "1lQCrXghPYhUWI2mg2i95KG-07giB1y_D": "/videos/rapid-prototyping-ecu-s-bayern-mp3.mp4",

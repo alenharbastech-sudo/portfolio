@@ -3,6 +3,8 @@ import { ProjectCard } from "@/app/components/project-card";
 import { sanityFetch } from "@/sanity/lib/live";
 import { projectsQuery, type Project } from "@/sanity/lib/projects";
 
+export const dynamic = "force-dynamic";
+
 export default async function ProjectsPage() {
   const { data } = await sanityFetch({ query: projectsQuery });
   const projects = data as Project[];

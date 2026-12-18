@@ -19,12 +19,17 @@
     "styled-components": "^6.7.0"
   },
   "devDependencies": {
+    "@portabletext/block-tools": "^6.0.11",
+    "@portabletext/types": "^4.0.3",
+    "@sanity/schema": "^7.1.0",
     "@tailwindcss/postcss": "^4",
+    "@types/jsdom": "^30.0.0",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.4",
+    "jsdom": "^31.3.0",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

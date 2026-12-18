@@ -18,6 +18,14 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
+## Projects
+
+Open [Sanity Studio](http://localhost:3000/studio), select **Project**, and publish changes to update the portfolio. Each project has its own details page. Use the project body to edit text, add images, and embed supported YouTube or Google Drive videos. Project lists use the main image as a thumbnail, or the first image in the project details if no main image is set.
+
+The EOSys ECU and Rapid Prototyping ECU S Bayern videos are served from `public/videos` instead of Google Drive. Other videos continue to use their existing embeds. Hosting videos with the site increases repository size and bandwidth usage.
+
+The reference import uses `scripts/import-reference-projects.ts`. Run `npx sanity exec scripts/import-reference-projects.ts --with-user-token` for a dry run, and add `-- --execute` to import. Existing imported documents are not overwritten on reruns.
+
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More

@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Alen Harbas — Developer Portfolio",
-  description: "Selected work and profile of Alen Harbas.",
+  title: "Harbas Embedded Solutions | Alen Harbas",
+  description: "Embedded systems and engineering portfolio of Alen Harbas.",
 };
 
 export default function RootLayout({

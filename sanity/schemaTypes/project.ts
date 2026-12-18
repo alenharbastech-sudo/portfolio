@@ -79,10 +79,16 @@ export const project = defineType({
             defineField({
               name: 'provider',
               type: 'string',
-              options: { list: ['youtube', 'drive'] },
+              options: { list: ['youtube', 'drive', 'local'] },
               validation: (rule) => rule.required(),
             }),
-            defineField({ name: 'videoId', title: 'Video ID', type: 'string', validation: (rule) => rule.required() }),
+            defineField({
+              name: 'videoId',
+              title: 'Video ID',
+              description: 'For local videos, use the filename without .mp4 from public/videos.',
+              type: 'string',
+              validation: (rule) => rule.required().regex(/^[\w-]+$/),
+            }),
             defineField({ name: 'title', type: 'string', validation: (rule) => rule.required() }),
           ],
         }),

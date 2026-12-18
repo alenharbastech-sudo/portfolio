@@ -44,7 +44,9 @@ const bodyComponents: PortableTextComponents = {
     },
     projectVideo: ({ value }) => {
       if (!/^[\w-]+$/.test(value?.videoId ?? "")) return null;
-      const localSource = value.provider === "drive" ? localDriveVideos[value.videoId] : undefined;
+      const localSource = value.provider === "local"
+        ? `/videos/${value.videoId}.mp4`
+        : value.provider === "drive" ? localDriveVideos[value.videoId] : undefined;
       if (localSource) {
         return (
           <div className="project-body-video">

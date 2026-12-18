@@ -19,7 +19,7 @@ export type ProjectBodyImage = {
 export type ProjectBodyVideo = {
   _type: "projectVideo";
   _key: string;
-  provider: "youtube" | "drive";
+  provider: "youtube" | "drive" | "local";
   videoId: string;
   title: string;
 };
@@ -47,7 +47,12 @@ export const projectFields = `
   responsibilities, tools, technologies, projectUrl, repositoryUrl, image
 `;
 
-export const projectsQuery = `*[_type == "project" && hiddenFromSite != true] | order(select(year == "Not specified" => 1, 0) asc, featured desc, year desc) {
+export const projectsQuery = `*[_type == "project" && hiddenFromSite != true] | order(
+  select(year == "Not specified" => 1, 0) asc,
+  select(slug.current == "ah-uds-flash-tool" => *[_id == "google-reference-abb"][0].featured, featured) desc,
+  select(slug.current == "ah-uds-flash-tool" => coalesce(*[_id == "google-reference-abb"][0].year, year), year) desc,
+  select(slug.current == "abb" => 0, slug.current == "ah-uds-flash-tool" => 1, 2) asc
+) {
   ${projectFields},
   "thumbnail": coalesce(select(defined(image.asset._ref) => image), body[_type == "image" && defined(asset._ref)][0])
 }`;

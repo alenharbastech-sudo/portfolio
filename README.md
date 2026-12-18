@@ -20,13 +20,15 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 ## Projects
 
-Open [Sanity Studio](http://localhost:3000/studio), select **Project**, and publish changes to update the portfolio. Each project has its own details page. Use the project body to edit text, add images, and embed supported YouTube or Google Drive videos. Project lists use the main image as a thumbnail, or the first image in the project details if no main image is set.
+Open [Sanity Studio](http://localhost:3000/studio), select **Project**, and publish changes to update the portfolio. Each project has its own details page. Use the project body to edit text, add images, and embed YouTube, Google Drive, or local videos. For a local video, add the MP4 to `public/videos`, select `local`, and enter its filename without `.mp4` as the video ID. Project lists use the main image as a thumbnail, or the first image in the project details if no main image is set.
 
 The recovered Google Drive videos are served from `public/videos`; YouTube videos continue to use their existing embeds. The largest videos use Git LFS. Hosting videos with the site increases repository size and bandwidth usage, and deployment requires a platform that supports the files and Git LFS.
 
 The reference import uses `scripts/import-reference-projects.ts`. Run `npx sanity exec scripts/import-reference-projects.ts --with-user-token` for a dry run, and add `-- --execute` to import. Existing imported documents are not overwritten on reruns.
 
 Additional project pages use `scripts/import-extra-reference-projects.ts`. Provide an absolute `--snapshot-dir` outside the project, plus `--snapshot --download` to prepare a preview; rerun with `--execute` to import. The script refuses to overwrite existing projects. Unavailable source media is marked in the imported content, and projects with dates marked "Not specified" appear last.
+
+The AH UDS Flash Tool project is placed immediately after ABB HES 580 in project lists.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 

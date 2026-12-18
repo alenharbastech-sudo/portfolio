@@ -18,6 +18,13 @@ const localDriveVideos: Record<string, string> = {
   "16kJyM6WDCYNwis2pnmuezyBHnYnUTCBO": "/videos/ecu-s-canoe-control.mp4",
   "14s2eobostLS_xGP0sQE71GBqpy9K3HrF": "/videos/ecu-s-lin-master-test.mp4",
   "12--Gmiw1A1MtYZzElD3lr_CYtEKWnKCP": "/videos/ecu-s-stream-player.mp4",
+  "1X0nGYjKOq8d8q-GPXzz_M22BGMwxBiTb": "/videos/gokart-implementation.mp4",
+  "1WzVHd_H783Drd8h_6KAqqQ3p7GPt9LXm": "/videos/gokart-dashboard.mp4",
+  "1_-4PG66Tv1tZEpBgaQ9ie5sxYrjx-97g": "/videos/gokart-calibration.mp4",
+  "1RImBaNeaNV5ZJ8HHIdyHCrzN1OIS--oB": "/videos/gokart-test-drive.mp4",
+  "1wcMpGTGJr2MbNnZNhIfCva2PSzcryh56": "/videos/usb2can-flash-uds.mp4",
+  "1YBB5DC7Y7VJYHqyn94WOf1gCM30ii48m": "/videos/usb2can-flashing-led.mp4",
+  "1iMcWrJW3qGcABenlx3SSu-fgZMpRX6d_": "/videos/fpga-xcp-buzzer.mp4",
 };
 
 const bodyComponents: PortableTextComponents = {

@@ -22,7 +22,7 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 Open [Sanity Studio](http://localhost:3000/studio), select **Project**, and publish changes to update the portfolio. Each project has its own details page. Use the project body to edit text, add images, and embed supported YouTube or Google Drive videos. Project lists use the main image as a thumbnail, or the first image in the project details if no main image is set.
 
-The EOSys ECU and Rapid Prototyping ECU S Bayern videos are served from `public/videos` instead of Google Drive. Other videos continue to use their existing embeds. Hosting videos with the site increases repository size and bandwidth usage.
+The recovered Google Drive videos are served from `public/videos`; YouTube videos continue to use their existing embeds. The largest video uses Git LFS. Hosting videos with the site increases repository size and bandwidth usage, and deployment requires a platform that supports the files and Git LFS.
 
 The reference import uses `scripts/import-reference-projects.ts`. Run `npx sanity exec scripts/import-reference-projects.ts --with-user-token` for a dry run, and add `-- --execute` to import. Existing imported documents are not overwritten on reruns.
 

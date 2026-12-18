@@ -53,8 +53,6 @@ const evaluationPages = [
 const availableDriveVideos = new Set([
   "1Qdlw_OXiI_xoFYF2_p75PJfWvDV9AGZy",
   "1lQCrXghPYhUWI2mg2i95KG-07giB1y_D",
-]);
-const unavailableDriveVideos = new Set([
   "13MzOE7aKXw79z3OIG1iCkFioEJHD9beG",
   "1EexR9YacxyMNHobkMPuaC7lh3EE1tzMR",
   "14yqiEAzra6w_ygRWSkocfuBeHEOI-tjV",
@@ -212,10 +210,6 @@ function convert(sections: Element[], page: string): MigrationBlock[] {
           if (youtube) return block({ _type: "projectVideo", provider: "youtube", videoId: youtube[1], title });
           const drive = url.hostname === "drive.google.com" && url.pathname.match(/^\/file\/d\/([\w-]+)\/preview/);
           if (drive && availableDriveVideos.has(drive[1])) return block({ _type: "projectVideo", provider: "drive", videoId: drive[1], title });
-          if (drive && unavailableDriveVideos.has(drive[1])) {
-            warnings.push(`Unavailable Drive video on ${page}: ${title}`);
-            return undefined;
-          }
           throw new Error(`Unrecognized embedded media on ${page}: ${url.href}`);
         }
         return undefined;

@@ -9,6 +9,15 @@ import { projectImageUrl, projectQuery, type Project } from "@/sanity/lib/projec
 const localDriveVideos: Record<string, string> = {
   "1Qdlw_OXiI_xoFYF2_p75PJfWvDV9AGZy": "/videos/eosys-ecu-vid-20220529-141452.mp4",
   "1lQCrXghPYhUWI2mg2i95KG-07giB1y_D": "/videos/rapid-prototyping-ecu-s-bayern-mp3.mp4",
+  "13MzOE7aKXw79z3OIG1iCkFioEJHD9beG": "/videos/hmi-test.mp4",
+  "1EexR9YacxyMNHobkMPuaC7lh3EE1tzMR": "/videos/hmi-poti.mp4",
+  "1lJ0m-wIeTj90qrJCLmVQGiN5OT9f6XrY": "/videos/ecu-h-sine.mp4",
+  "14ObgHxaUBPA-aMoZefHMne8y557BakD8": "/videos/ecu-h-python2.mp4",
+  "16Um3muU7mJ34XRA7PY7Uu-_NqL_-52Gc": "/videos/ecu-h-xcp-test.mp4",
+  "14yqiEAzra6w_ygRWSkocfuBeHEOI-tjV": "/videos/ecu-s-custom-app.mp4",
+  "16kJyM6WDCYNwis2pnmuezyBHnYnUTCBO": "/videos/ecu-s-canoe-control.mp4",
+  "14s2eobostLS_xGP0sQE71GBqpy9K3HrF": "/videos/ecu-s-lin-master-test.mp4",
+  "12--Gmiw1A1MtYZzElD3lr_CYtEKWnKCP": "/videos/ecu-s-stream-player.mp4",
 };
 
 const bodyComponents: PortableTextComponents = {

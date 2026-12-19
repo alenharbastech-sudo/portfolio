@@ -28,6 +28,8 @@ The reference import uses `scripts/import-reference-projects.ts`. Run `npx sanit
 
 Additional project pages use `scripts/import-extra-reference-projects.ts`. Provide an absolute `--snapshot-dir` outside the project, plus `--snapshot --download` to prepare a preview; rerun with `--execute` to import. The script refuses to overwrite existing projects. Unavailable source media is marked in the imported content, and projects with dates marked "Not specified" appear last.
 
+The one-time `scripts/proofread-projects.ts` correction uses exact text matches and revision checks to avoid overwriting later edits. Run `npx sanity exec scripts/proofread-projects.ts --with-user-token` for a dry run, adding `-- --execute` to publish or `-- --verify` to check the published corrections. Applying it intentionally stops if the expected original text has already changed.
+
 The AH UDS Flash Tool project is placed immediately after ABB HES 580 in project lists.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
